@@ -1,1 +1,20 @@
-Welcome to the LunarYueEngine wiki!
+LunarYueエンジンのウィキへようこそ！
+
+ここでは、以下の内容を見つけることができます。
+
+[LunarYueエンジンアーキテクチャドキュメント](https://github.com/wuyukwi/LunarYueEngine/wiki/LunarYue%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88)
+
+[LunarYueエンジンの新機能追加ガイド](https://github.com/wuyukwi/LunarYueEngine/wiki/LunarYue%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E8%BF%BD%E5%8A%A0%E3%82%AC%E3%82%A4%E3%83%89)
+
+今後追加される予定の内容：
+
+* LunarYueエンジン機能の説明
+* LunarYueエンジンAPIドキュメント
+* LunarYueエンジンのコーディング規約
+
+ドキュメント内のすべてのコードブロックは、プロジェクト内のフォルダ、ファイル名、または識別子に対応しています。
+ドキュメント内のすべてのゲームオブジェクトは、GOと簡単に呼ばれています。
+
+皆さんが参加してページを一緒に充実させることを大歓迎します！
+
+新しいページについて素晴らしいアイデアがある場合は、ディスカッションエリアで私たちと議論することも歓迎します。
